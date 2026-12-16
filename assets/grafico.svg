@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460">
+<rect width="920" height="460" rx="28" fill="#160a24"/>
+<text x="48" y="64" font-family="sans-serif" font-size="30" font-weight="bold" fill="#fdf4ff">Apresentações que Conectam — arco narrativo</text>
+<text x="48" y="96" font-family="sans-serif" font-size="16" fill="#e9d5ff">demo fictícia · 98/100 · História pronta para o palco · ~12.7 min de fala</text>
+<polyline points="110,228 250,168 390,132 530,204 670,156 810,120" fill="none" stroke="#ec4899" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="110" cy="228" r="17" fill="#c084fc"/>
+<text x="110" y="398" font-family="sans-serif" font-size="15" fill="#f5d0fe" text-anchor="middle">Gancho</text>
+<circle cx="250" cy="168" r="17" fill="#a855f7"/>
+<text x="250" y="398" font-family="sans-serif" font-size="15" fill="#f5d0fe" text-anchor="middle">Problema</text>
+<circle cx="390" cy="132" r="17" fill="#ec4899"/>
+<text x="390" y="398" font-family="sans-serif" font-size="15" fill="#f5d0fe" text-anchor="middle">História</text>
+<circle cx="530" cy="204" r="17" fill="#f472b6"/>
+<text x="530" y="398" font-family="sans-serif" font-size="15" fill="#f5d0fe" text-anchor="middle">Dados</text>
+<circle cx="670" cy="156" r="17" fill="#a78bfa"/>
+<text x="670" y="398" font-family="sans-serif" font-size="15" fill="#f5d0fe" text-anchor="middle">Solução</text>
+<circle cx="810" cy="120" r="17" fill="#f0abfc"/>
+<text x="810" y="398" font-family="sans-serif" font-size="15" fill="#f5d0fe" text-anchor="middle">Chamada</text>
+<text x="48" y="438" font-family="sans-serif" font-size="14" fill="#c084fc">ARA 208 · local e privado · 127.0.0.1:2080</text>
+</svg>
