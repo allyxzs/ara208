@@ -1,0 +1,13 @@
+{
+  "titulo": "Como reduzimos o retrabalho pela metade (fictícia)",
+  "publico": "Lideranças de operações que aprovam o orçamento",
+  "duracaoMin": 15,
+  "slides": [
+    { "titulo": "A sexta-feira que perdemos", "tipo": "gancho", "palavras": 12, "roteiroPalavras": 130, "visual": true },
+    { "titulo": "Retrabalho consumia 18 h/semana", "tipo": "problema", "palavras": 28, "roteiroPalavras": 220, "visual": true },
+    { "titulo": "A história da equipe de triagem", "tipo": "historia", "palavras": 18, "roteiroPalavras": 460, "visual": true },
+    { "titulo": "Números de 90 dias", "tipo": "dados", "palavras": 32, "roteiroPalavras": 320, "visual": true },
+    { "titulo": "Novo fluxo em 3 passos", "tipo": "solucao", "palavras": 40, "roteiroPalavras": 360, "visual": true },
+    { "titulo": "Piloto em janeiro: precisamos de vocês", "tipo": "chamada", "palavras": 15, "roteiroPalavras": 160, "visual": false }
+  ]
+}
